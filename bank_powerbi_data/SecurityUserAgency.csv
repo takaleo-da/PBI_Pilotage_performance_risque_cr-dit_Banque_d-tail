@@ -1,0 +1,17 @@
+UserEmail,AccessLevel,Region,AgencyId
+headoffice@bankdemo.com,HeadOffice,,
+regional.ouest@bankdemo.com,Regional,Ouest,
+regional.nord@bankdemo.com,Regional,Nord,
+regional.est@bankdemo.com,Regional,Est,
+regional.sud@bankdemo.com,Regional,Sud,
+regional.idf@bankdemo.com,Regional,Ile-de-France,
+manager.ag_003@bankdemo.com,Agency,,AG_003
+manager.ag_029@bankdemo.com,Agency,,AG_029
+manager.ag_030@bankdemo.com,Agency,,AG_030
+manager.ag_018@bankdemo.com,Agency,,AG_018
+manager.ag_009@bankdemo.com,Agency,,AG_009
+manager.ag_015@bankdemo.com,Agency,,AG_015
+manager.ag_008@bankdemo.com,Agency,,AG_008
+manager.ag_021@bankdemo.com,Agency,,AG_021
+manager.ag_001@bankdemo.com,Agency,,AG_001
+manager.ag_023@bankdemo.com,Agency,,AG_023

@@ -1,0 +1,9 @@
+ProductId,ProductName,ProductType,ProductCategory,IsLoanProduct
+PRD_CA,Compte Courant,CurrentAccount,Payments,0
+PRD_SAV,Livret Epargne,Savings,Deposits,0
+PRD_CC,Carte Bancaire,Card,Payments,0
+PRD_MTG,Crédit Immobilier,Loan,Lending,1
+PRD_PER,Crédit Personnel,Loan,Lending,1
+PRD_AUT,Crédit Auto,Loan,Lending,1
+PRD_SME,Crédit Pro (PME),Loan,Lending,1
+PRD_INS,Assurance,Insurance,Fees,0
